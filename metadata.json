@@ -1,0 +1,8 @@
+{
+  "name": "Gratitude Jar",
+  "description": "A digital time capsule for your happiest moments. Collect weekly memories and reveal them at the end of the year.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
